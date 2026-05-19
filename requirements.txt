@@ -4,7 +4,7 @@ anyio==4.10.0
 click==8.2.1
 dnspython==2.8.0
 h11==0.16.0
-idna==3.10
+idna==3.15
 numpy==2.3.3
 pandas==2.3.2
 pydantic==2.11.9
